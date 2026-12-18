@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="High-fidelity lesson and quiz mobile UI mockups for PyPath.">
+  <title>PyPath — Lesson & Quiz Mockups</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-definitions" aria-hidden="true">
+    <defs>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24">
+        <path d="M19 12H5M12 19l-7-7 7-7"/>
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14M12 5l7 7-7 7"/>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M18 6 6 18M6 6l12 12"/>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="M20 6 9 17l-5-5"/>
+      </symbol>
+      <symbol id="i-bulb" viewBox="0 0 24 24">
+        <path d="M9 18h6M10 22h4M8.5 14.5A6 6 0 1 1 15.5 14.5C14.5 15.3 14 16 14 17h-4c0-1-.5-1.7-1.5-2.5Z"/>
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14"/>
+      </symbol>
+      <symbol id="i-code" viewBox="0 0 24 24">
+        <path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/>
+      </symbol>
+      <symbol id="i-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 11v5M12 8h.01"/>
+      </symbol>
+      <symbol id="i-award" viewBox="0 0 24 24">
+        <circle cx="12" cy="9" r="6"/>
+        <path d="m8.5 14-1.5 8 5-3 5 3-1.5-8M12 6v3l2 1"/>
+      </symbol>
+      <symbol id="i-review" viewBox="0 0 24 24">
+        <path d="M20 7v5h-5M4 17v-5h5M6.1 8A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 11.9-2"/>
+      </symbol>
+      <symbol id="i-signal" viewBox="0 0 24 24">
+        <path d="M4 18v2M9 14v6M14 9v11M19 4v16"/>
+      </symbol>
+      <symbol id="i-wifi" viewBox="0 0 24 24">
+        <path d="M3 9a14 14 0 0 1 18 0M6 13a9 9 0 0 1 12 0M9.5 16.5a4 4 0 0 1 5 0M12 20h.01"/>
+      </symbol>
+      <symbol id="i-battery" viewBox="0 0 24 24">
+        <rect x="2" y="7" width="18" height="10" rx="2"/>
+        <path d="M22 11v2M5 10h11v4H5z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="showcase-header">
+    <div class="showcase-header__inner">
+      <div class="showcase-nav">
+        <div class="brand">
+          <span class="brand__mark">Py</span>
+          <span class="brand__name">PyPath</span>
+        </div>
+        <span class="prototype-label">Static design board</span>
+      </div>
+      <div class="showcase-hero">
+        <div class="showcase-hero__copy">
+          <p class="eyebrow">ANDROID · LEARNING EXPERIENCE</p>
+          <h1>Lesson &amp; quiz mockups</h1>
+          <p>A clean, encouraging learning flow for complete beginners, from a short concept lesson to a rewarded quiz completion.</p>
+        </div>
+        <ul class="design-tokens" aria-label="Core design tokens">
+          <li><span class="token-swatch token-swatch--primary"></span><span>Primary</span><code>#635BFF</code></li>
+          <li><span class="token-swatch token-swatch--ink"></span><span>Ink</span><code>#17233C</code></li>
+          <li><span class="token-swatch token-swatch--success"></span><span>Success</span><code>#16865C</code></li>
+          <li><span class="token-swatch token-swatch--canvas"></span><span>Canvas</span><code>#F4F6FB</code></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="showcase-main">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">CORE FLOW</p>
+        <h2>Learn, practice, progress</h2>
+      </div>
+      <p>Five screens · 390 × 844 mobile frames</p>
+    </div>
+
+    <div class="screen-grid">
+      <figure class="screen-item">
+        <figcaption class="screen-caption">
+          <span class="screen-number">01</span>
+          <div><h3>Lesson</h3><p>Concept and example</p></div>
+          <span class="state-pill">Default</span>
+        </figcaption>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="dynamic-island"></div>
+            <div class="status-bar">
+              <span>9:41</span>
+              <div class="status-icons">
+                <svg class="icon status-icon"><use href="#i-signal"/></svg>
+                <svg class="icon status-icon"><use href="#i-wifi"/></svg>
+                <svg class="icon status-icon status-icon--battery"><use href="#i-battery"/></svg>
+              </div>
+            </div>
+            <div class="app-bar">
+              <span class="icon-button"><svg class="icon"><use href="#i-arrow-left"/></svg></span>
+              <div class="app-bar__title"><strong>Variables</strong><span>Lesson 2 of 4</span></div>
+              <span class="app-bar__spacer"></span>
+            </div>
+            <div class="progress-track"><span class="progress--50"></span></div>
+            <div class="screen-content lesson-content">
+              <p class="content-eyebrow">PYTHON BASICS</p>
+              <h2 class="screen-title">Variables</h2>
+              <p class="screen-description">Store a value so you can use it later.</p>
+
+              <div class="code-window">
+                <div class="code-window__header">
+                  <div class="window-dots"><span></span><span></span><span></span></div>
+                  <span>example.py</span>
+                  <span class="code-language">PY</span>
+                </div>
+                <div class="code-block">
+                  <div class="code-line"><span class="line-number">1</span><span class="code-text"><span class="syntax-variable">age</span> <span class="syntax-operator">=</span> <span class="syntax-number">12</span></span></div>
+                  <div class="code-line"><span class="line-number">2</span><span class="code-text"><span class="syntax-function">print</span><span class="syntax-plain">(</span><span class="syntax-variable">age</span><span class="syntax-plain">)</span></span></div>
+                </div>
+              </div>
+
+              <div class="output-card">
+                <span class="output-label">OUTPUT</span>
+                <code>12</code>
+              </div>
+
+              <div class="key-idea">
+                <span class="key-idea__icon"><svg class="icon"><use href="#i-bulb"/></svg></span>
+                <div><strong>Key idea</strong><p><code>=</code> assigns a value.<br><code>==</code> compares values.</p></div>
+              </div>
+
+              <div class="text-button text-button--example">Show another example <svg class="icon"><use href="#i-plus"/></svg></div>
+            </div>
+            <div class="bottom-action">
+              <div class="primary-button">Continue <svg class="icon"><use href="#i-arrow-right"/></svg></div>
+            </div>
+            <div class="home-indicator"></div>
+          </div>
+        </div>
+      </figure>
+
+      <figure class="screen-item">
+        <figcaption class="screen-caption">
+          <span class="screen-number">02</span>
+          <div><h3>Quiz question</h3><p>Multiple choice</p></div>
+          <span class="state-pill">Selected</span>
+        </figcaption>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="dynamic-island"></div>
+            <div class="status-bar">
+              <span>9:41</span>
+              <div class="status-icons">
+                <svg class="icon status-icon"><use href="#i-signal"/></svg>
+                <svg class="icon status-icon"><use href="#i-wifi"/></svg>
+                <svg class="icon status-icon status-icon--battery"><use href="#i-battery"/></svg>
+              </div>
+            </div>
+            <div class="app-bar">
+              <span class="icon-button"><svg class="icon"><use href="#i-close"/></svg></span>
+              <div class="app-bar__title"><strong>Quick check</strong><span>Question 1 of 3</span></div>
+              <span class="app-bar__spacer"></span>
+            </div>
+            <div class="progress-track"><span class="progress--33"></span></div>
+            <div class="screen-content quiz-content">
+              <p class="content-eyebrow">PREDICT THE OUTPUT</p>
+              <h2 class="screen-title screen-title--question">What does this code print?</h2>
+
+              <div class="code-window code-window--quiz">
+                <div class="code-window__header">
+                  <div class="window-dots"><span></span><span></span><span></span></div>
+                  <span>question.py</span>
+                  <span class="code-language">PY</span>
+                </div>
+                <div class="code-block">
+                  <div class="code-line"><span class="line-number">1</span><span class="code-text"><span class="syntax-variable">x</span> <span class="syntax-operator">=</span> <span class="syntax-number">4</span></span></div>
+                  <div class="code-line"><span class="line-number">2</span><span class="code-text"><span class="syntax-variable">x</span> <span class="syntax-operator">=</span> <span class="syntax-variable">x</span> <span class="syntax-operator">+</span> <span class="syntax-number">1</span></span></div>
+                  <div class="code-line"><span class="line-number">3</span><span class="code-text"><span class="syntax-function">print</span><span class="syntax-plain">(</span><span class="syntax-variable">x</span><span class="syntax-plain">)</span></span></div>
+                </div>
+              </div>
+
+              <div class="answer-list">
+                <div class="answer-option"><span class="answer-letter">A</span><span class="answer-text">4</span><span class="radio"></span></div>
+                <div class="answer-option answer-option--selected"><span class="answer-letter">B</span><span class="answer-text">5</span><span class="radio radio--selected"></span></div>
+                <div class="answer-option"><span class="answer-letter">C</span><span class="answer-text code-answer">x + 1</span><span class="radio"></span></div>
+                <div class="answer-option"><span class="answer-letter">D</span><span class="answer-text">An error</span><span class="radio"></span></div>
+              </div>
+            </div>
+            <div class="bottom-action">
+              <div class="primary-button">Check answer <svg class="icon"><use href="#i-arrow-right"/></svg></div>
+            </div>
+            <div class="home-indicator"></div>
+          </div>
+        </div>
+      </figure>
+
+      <figure class="screen-item">
+        <figcaption class="screen-caption">
+          <span class="screen-number">03</span>
+          <div><h3>Answer feedback</h3><p>Correct response</p></div>
+          <span class="state-pill state-pill--success">Success</span>
+        </figcaption>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="dynamic-island"></div>
+            <div class="status-bar">
+              <span>9:41</span>
+              <div class="status-icons">
+                <svg class="icon status-icon"><use href="#i-signal"/></svg>
+                <svg class="icon status-icon"><use href="#i-wifi"/></svg>
+                <svg class="icon status-icon status-icon--battery"><use href="#i-battery"/></svg>
+              </div>
+            </div>
+            <div class="app-bar">
+              <span class="icon-button"><svg class="icon"><use href="#i-close"/></svg></span>
+              <div class="app-bar__title"><strong>Quick check</strong><span>Question 1 of 3</span></div>
+              <span class="app-bar__spacer"></span>
+            </div>
+            <div class="progress-track"><span class="progress--33"></span></div>
+            <div class="screen-content feedback-content">
+              <div class="feedback-banner feedback-banner--success">
+                <span class="feedback-banner__icon"><svg class="icon"><use href="#i-check"/></svg></span>
+                <div><strong>Correct!</strong><span>Great work</span></div>
+                <span class="xp-pill">+5 XP</span>
+              </div>
+
+              <div class="answer-option answer-option--correct">
+                <span class="answer-letter">B</span><span class="answer-text">5</span>
+                <svg class="icon answer-state-icon"><use href="#i-check"/></svg>
+              </div>
+
+              <div class="explanation-card">
+                <p class="content-eyebrow">WHY?</p>
+                <p><strong>x</strong> starts as <strong>4</strong>. The second line adds <strong>1</strong> and stores <strong>5</strong> back in <strong>x</strong>.</p>
+                <p>So <code>print(x)</code> outputs <strong>5</strong>.</p>
+              </div>
+
+              <div class="code-window code-window--compact">
+                <div class="code-window__header">
+                  <div class="window-dots"><span></span><span></span><span></span></div>
+                  <span>explanation.py</span>
+                  <span class="code-language">PY</span>
+                </div>
+                <div class="code-block">
+                  <div class="code-line"><span class="line-number">1</span><span class="code-text"><span class="syntax-variable">x</span> <span class="syntax-operator">=</span> <span class="syntax-number">4</span></span></div>
+                  <div class="code-line"><span class="line-number">2</span><span class="code-text"><span class="syntax-variable">x</span> <span class="syntax-operator">=</span> <span class="syntax-variable">x</span> <span class="syntax-operator">+</span> <span class="syntax-number">1</span> <span class="syntax-comment"># x is now 5</span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="bottom-action">
+              <div class="primary-button">Next question <svg class="icon"><use href="#i-arrow-right"/></svg></div>
+            </div>
+            <div class="home-indicator"></div>
+          </div>
+        </div>
+      </figure>
+
+      <figure class="screen-item">
+        <figcaption class="screen-caption">
+          <span class="screen-number">04</span>
+          <div><h3>Answer feedback</h3><p>Incorrect response</p></div>
+          <span class="state-pill state-pill--warning">Guidance</span>
+        </figcaption>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="dynamic-island"></div>
+            <div class="status-bar">
+              <span>9:41</span>
+              <div class="status-icons">
+                <svg class="icon status-icon"><use href="#i-signal"/></svg>
+                <svg class="icon status-icon"><use href="#i-wifi"/></svg>
+                <svg class="icon status-icon status-icon--battery"><use href="#i-battery"/></svg>
+              </div>
+            </div>
+            <div class="app-bar">
+              <span class="icon-button"><svg class="icon"><use href="#i-close"/></svg></span>
+              <div class="app-bar__title"><strong>Quick check</strong><span>Question 1 of 3</span></div>
+              <span class="app-bar__spacer"></span>
+            </div>
+            <div class="progress-track"><span class="progress--33"></span></div>
+            <div class="screen-content feedback-content">
+              <div class="feedback-banner feedback-banner--warning">
+                <span class="feedback-banner__icon"><svg class="icon"><use href="#i-info"/></svg></span>
+                <div><strong>Not quite</strong><span>Let’s work it out</span></div>
+              </div>
+
+              <div class="correct-answer-label">CORRECT ANSWER</div>
+              <div class="answer-option answer-option--correct">
+                <span class="answer-letter">B</span><span class="answer-text">5</span>
+                <svg class="icon answer-state-icon"><use href="#i-check"/></svg>
+              </div>
+
+              <div class="explanation-card explanation-card--warning">
+                <p class="content-eyebrow">HINT</p>
+                <p><code>x = x + 1</code> means “take the current value of <strong>x</strong>, add <strong>1</strong>, and store the result back in <strong>x</strong>.”</p>
+              </div>
+
+              <div class="review-example">
+                <span class="review-example__icon"><svg class="icon"><use href="#i-review"/></svg></span>
+                <div><strong>Review the example</strong><span>Revisit variables and assignment</span></div>
+                <svg class="icon"><use href="#i-arrow-right"/></svg>
+              </div>
+
+              <div class="encouragement-note">
+                <svg class="icon"><use href="#i-bulb"/></svg>
+                <p>Mistakes are part of learning. You can try a similar question next.</p>
+              </div>
+            </div>
+            <div class="bottom-action">
+              <div class="primary-button">Got it, continue <svg class="icon"><use href="#i-arrow-right"/></svg></div>
+            </div>
+            <div class="home-indicator"></div>
+          </div>
+        </div>
+      </figure>
+
+      <figure class="screen-item screen-item--complete">
+        <figcaption class="screen-caption">
+          <span class="screen-number">05</span>
+          <div><h3>Quiz complete</h3><p>Reward and progression</p></div>
+          <span class="state-pill">Reward</span>
+        </figcaption>
+        <div class="phone">
+          <div class="phone-screen completion-screen">
+            <div class="dynamic-island"></div>
+            <div class="status-bar">
+              <span>9:41</span>
+              <div class="status-icons">
+                <svg class="icon status-icon"><use href="#i-signal"/></svg>
+                <svg class="icon status-icon"><use href="#i-wifi"/></svg>
+                <svg class="icon status-icon status-icon--battery"><use href="#i-battery"/></svg>
+              </div>
+            </div>
+            <div class="completion-close"><span class="icon-button"><svg class="icon"><use href="#i-close"/></svg></span></div>
+            <div class="screen-content completion-content">
+              <div class="completion-hero">
+                <span class="completion-hero__ring completion-hero__ring--outer"></span>
+                <span class="completion-hero__ring completion-hero__ring--inner"></span>
+                <span class="completion-hero__icon"><svg class="icon"><use href="#i-award"/></svg></span>
+              </div>
+              <p class="content-eyebrow">QUICK CHECK FINISHED</p>
+              <h2 class="completion-title">Quiz complete!</h2>
+              <p class="completion-subtitle">You answered all 3 questions correctly.</p>
+
+              <div class="xp-card">
+                <div><span>Total earned</span><strong>+15 XP</strong></div>
+                <span class="xp-card__badge"><svg class="icon"><use href="#i-check"/></svg></span>
+              </div>
+
+              <div class="level-card">
+                <div class="level-card__heading"><strong>Level 2</strong><span>80 / 100 XP</span></div>
+                <div class="level-progress"><span></span></div>
+                <p>20 XP until Level 3</p>
+              </div>
+
+              <div class="next-card">
+                <span class="next-card__icon"><svg class="icon"><use href="#i-code"/></svg></span>
+                <div><span>UP NEXT</span><strong>Coding exercise</strong><p>Build a simple greeting</p></div>
+                <svg class="icon next-card__arrow"><use href="#i-arrow-right"/></svg>
+              </div>
+            </div>
+            <div class="bottom-action bottom-action--completion">
+              <div class="primary-button">Start coding exercise <svg class="icon"><use href="#i-arrow-right"/></svg></div>
+              <div class="secondary-button">Review quiz</div>
+            </div>
+            <div class="home-indicator"></div>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="showcase-footer">
+    <span class="brand__mark brand__mark--small">Py</span>
+    <p>PyPath design system · Clean, accessible, beginner-friendly</p>
+  </footer>
+</body>
+</html>
